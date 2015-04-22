@@ -16,9 +16,10 @@ You can open Gmail, Twitter, Google Drive from ale:
 
     ale> gmail
     
-You can also empty trash, remove files etc.:
+You can also empty trash, remove files, restart etc.:
     
     ale> emptytrash
     ale> remove document
+    ale> restart
     
 Found a bug? Have an awesome idea? Please open an issue on this github page.
