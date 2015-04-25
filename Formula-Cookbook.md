@@ -1,5 +1,5 @@
 ###Simple example###
-You can easily add new formulas in Ale.
+You can easily add new formulae in Ale.
 
 For example. It's Google search formula:
 
