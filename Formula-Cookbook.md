@@ -19,7 +19,7 @@ For example. It's Google search formula:
         def main(self):
             self.search()
 
-Your Formula class must include `main` method.
+Your Formula class should include `main` method.
 
 ###Contributing###
 
